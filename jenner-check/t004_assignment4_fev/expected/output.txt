@@ -1,0 +1,213 @@
+                                                   The Jenner System             17:11 Thursday, December 24, 2026     1
+
+                                                   The FREQ Procedure
+
+                                               Table of agecat by fevcat
+
+                                          agecat     fevcat
+
+                                          Frequency|
+                                          Expected |
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |low     |high    |  Total
+                                          ---------+--------+--------+
+                                                 0 |      8 |      0 |      8
+                                                   |      5 |      3 |
+                                                   |  50.00 |   0.00 |  50.00
+                                                   | 100.00 |   0.00 |
+                                                   |  80.00 |   0.00 |
+                                          ---------+--------+--------+
+                                                 1 |      2 |      6 |      8
+                                                   |      5 |      3 |
+                                                   |  12.50 |  37.50 |  50.00
+                                                   |  25.00 |  75.00 |
+                                                   |  20.00 | 100.00 |
+                                          ---------+--------+--------+
+                                          Total          10        6       16
+                                                      62.50    37.50   100.00
+
+                                        Statistics for Table of agecat by fevcat
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     1      9.6000    0.0019
+                                 Likelihood Ratio Chi-Square    1     12.1727    0.0005
+                                 Continuity Adj. Chi-Square     1      6.6667    0.0098
+                                 Mantel-Haenszel Chi-Square     1      9.0000    0.0027
+                                 Phi Coefficient                       0.7746
+                                 Contingency Coefficient               0.6124
+                                 Cramer's V                            0.7746
+
+                                  WARNING: 50% of the cells have expected counts less
+                                           than 5. Chi-Square may not be a valid test.
+
+
+                                           Fisher's Exact Test
+                                           ----------------------------------
+                                           Cell (1,1) Frequency (F)         8
+                                           Left-sided Pr <= F          1.0000
+                                           Right-sided Pr >= F         0.0035
+
+                                           Table Probability (P)       0.0035
+                                           Two-sided Pr <= P           0.0070
+
+
+                                 Statistic                              Value       ASE
+                                 ------------------------------------------------------
+                                 Gamma                                 1.0000    0.0000
+                                 Kendall's Tau-b                       0.7746    0.1323
+                                 Stuart's Tau-c                        0.7500    0.1531
+
+                                 Somers' D C|R                         0.7500    0.1531
+                                 Somers' D R|C                         0.8000    0.1265
+
+                                 Pearson Correlation                   0.7746    0.1323
+                                 Spearman Correlation                  0.7746    0.1323
+
+                                 Lambda Asymmetric C|R                 0.6667    0.2722
+                                 Lambda Asymmetric R|C                 0.7500    0.1531
+                                 Lambda Symmetric                      0.7143    0.2000
+
+                                 Uncertainty Coefficient C|R           0.5750    0.1699
+                                 Uncertainty Coefficient R|C           0.5488    0.1807
+                                 Uncertainty Coefficient Symmetric     0.5616    0.1739
+
+
+                                             Odds Ratio and Relative Risks
+
+                           Statistic                        Value       95% Confidence Limits
+                           ------------------------------------------------------------------
+                           Odds Ratio                           .             .             .
+                           Relative Risk (Column 1)        4.0000        1.2045       13.2835
+                           Relative Risk (Column 2)        0.0000             .             .
+
+                                                    Sample Size = 16
+
+
+                                                FEV stratified by agecat         17:11 Thursday, December 24, 2026     2
+
+                                                  The TTEST Procedure
+                                                     Variable:  fev
+
+                 agecat      Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 0                                 8    2.2750    0.3991    0.1411    1.7000    2.9000
+                 1                                 8    3.5500    0.5477    0.1936    2.9000    4.4000
+                 Diff (1-2)  Pooled                    -1.2750    0.4792    0.2396                    
+                 Diff (1-2)  Satterthwaite             -1.2750              0.2396                    
+
+                 agecat      Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 0                            2.2750    1.9413    2.6087    0.3991    0.2639    0.8123
+                 1                            3.5500    3.0921    4.0079    0.5477    0.3621    1.1148
+                 Diff (1-2)  Pooled          -1.2750   -1.7889   -0.7611    0.4792    0.3508    0.7558
+                 Diff (1-2)  Satterthwaite   -1.2750   -1.7935   -0.7565                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            14     -5.32    0.0001
+                                 Satterthwaite  Unequal      12.799     -5.32    0.0001
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F         7         7      1.88    0.4226
+
+
+                                                FEV stratified by agecat         17:11 Thursday, December 24, 2026     3
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: fev                                                 
+
+                                         Number of Observations Read        16
+                                         Number of Observations Used        16
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   8.59284   8.59284    106.97    <.0001
+                           Error                  14   1.12466   0.08033                    
+                           Corrected Total        15   9.71750                              
+
+                               Root MSE             0.28343    R-Square            0.8843
+                               Dependent Mean       2.91250    Adj R-Sq            0.8760
+                               Coeff Var            9.73152
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    0.35631   0.25711      1.39    0.1875
+                              age               1    0.23107   0.02234     10.34    <.0001
+
+
+                                        Histogram to check normality assumption                                        4
+                                                                                 17:11 Thursday, December 24, 2026
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  r  (Residual)
+
+                                                        Moments
+
+                            N                          16    Sum Weights                 16
+                            Mean               3.0531E-16    Sum Observations     4.885E-15
+                            Std Deviation      0.27381992    Variance            0.07497735
+                            Skewness           -0.6956337    Kurtosis            -0.5690027
+                            Uncorrected SS     1.12466019    Corrected SS        1.12466019
+                            Coeff Variation    8.96855E16    Std Error Mean      0.06845498
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.000000     Std Deviation            0.27382
+                                 Median   0.010680     Variance                 0.07498
+                                 Mode      .           Range                    0.84466
+                                                       Interquartile Range      0.40000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  4.46E-15    Pr > |t|    1.0000
+                                    Sign           M         0    Pr >= |M|   1.0000
+                                    Signed Rank    S         2    Pr >= |S|   0.9399
+
+
+                                                Quantiles (Definition 5)
+ 
+                                               Level            Quantile
+
+                                               100% Max        0.3087379
+                                               99%             0.3087379
+                                               95%             0.3087379
+                                               90%             0.2951456
+                                               75% Q3          0.2519417
+                                               50% Median      0.0106796
+                                               25% Q1         -0.1480583
+                                               10%            -0.4533981
+                                               5%             -0.5359223
+                                               1%             -0.5359223
+                                               0% Min         -0.5359223
+
+
+                                                  Extreme Observations
+ 
+                                     -------Lowest------        ------Highest-----
+ 
+                                          Value      Obs            Value      Obs
+
+                                     -0.5359223       13         0.233010        5
+                                     -0.4533981       12         0.270874        8
+                                     -0.3601942        9         0.277670       11
+                                     -0.2291262       14         0.295146       16
+                                     -0.0669903        6         0.308738       10
+

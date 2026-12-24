@@ -1,0 +1,124 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          /* sample rows standing in for fev.sas7bdat */
+4          data fev_raw;
+5          input id age fev;
+6          cards;
+23         ;
+24         run;
+
+NOTE: The data set WORK.FEV_RAW has 16 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+25
+26         *1;
+27         data fev2;
+28         set fev_raw;
+29         length fevcat $5;
+30         if age=. then agecat=.;
+31         else if age>10 then agecat=1;
+32         else if age<=10 then agecat=0;
+33
+34         if fev=. then fevcat=" ";
+35         else if fev>3 then fevcat="high";
+36         else if fev<=3 then fevcat="low";
+37         run;
+
+NOTE: There were 16 observations read from the data set WORK.FEV_RAW.
+NOTE: The data set WORK.FEV2 has 16 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+38
+39         *2;
+40         proc freq data=fev2 order=data;
+41         tables agecat * fevcat/chisq expected measures;
+42         run;
+NOTE: There were 16 observations read from the data set WORK.FEV2.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+43
+44         *3;
+45         proc sgplot data=fev2;
+46         vbox fev / category= agecat dataskin=pressed fillattrs = (color=pink);
+47         title 'FEV stratified by agecat';
+48         run;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+49
+50         *5;
+51         proc ttest data=fev2;
+52         class agecat;
+53         var fev;
+54         run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.13 seconds
+      cpu time            0.13 seconds
+      
+
+55
+56         *6;
+57         proc reg data=fev2;
+58         model fev=age;
+59         output out=moddata (keep= fev age r pred)
+60         residual=r predicted=pred;
+61         run;
+62
+63         *7;
+64         proc sgplot data=fev2;
+NOTE: The data set WORK.MODDATA has 16 observations and 4 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+65         scatter x=age y=fev;
+66         title 'fev versus age';
+67         reg x=age y=fev/ lineattrs=(pattern=3 color=red);
+68         run;
+NOTE: Listing image output written to ./ods_output/sgplot1.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+69
+70         *9;
+71         proc sgplot data=moddata;
+72         histogram r/binwidth=0.1 fillattrs=(color=orange);
+73         density r;
+74         density r/type=kernel;
+75         keylegend/ location= inside position= topright;
+76         title 'Histogram to check normality assumption';
+77         run;
+NOTE: Listing image output written to ./ods_output/sgplot2.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
+78         proc univariate data=moddata;
+79         var r;
+80         qqplot/normal(mu=est sigma=est);
+81         run;
+NOTE: There were 16 observations read from the data set WORK.MODDATA.
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
+82
+83

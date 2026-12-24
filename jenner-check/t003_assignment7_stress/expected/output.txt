@@ -1,0 +1,147 @@
+                                                   The Jenner System             17:11 Thursday, December 24, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                Cumulative    Cumulative
+                               cond    Frequency     Percent     Frequency      Percent
+                               ---------------------------------------------------------
+                                  1           6       50.00             6        50.00
+                                  2           6       50.00            12       100.00
+
+                                                   The Jenner System             17:11 Thursday, December 24, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                              gender    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              F                6       50.00             6        50.00
+                              M                6       50.00            12       100.00
+
+                                                   The Jenner System             17:11 Thursday, December 24, 2026     3
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : strscog
+
+                            N
+                  cond    Obs            Mean          Median         Std Dev         Minimum         Maximum
+          ---------------------------------------------------------------------------------------------------
+                     1      6      14.3333333      14.5000000       2.5819889      11.0000000      18.0000000
+
+                     2      6      21.8333333      21.5000000       2.3166067      19.0000000      25.0000000
+          ---------------------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System             17:11 Thursday, December 24, 2026     4
+
+                                                  The MEANS Procedure
+
+                                             Analysis Variable : strstask
+
+                            N
+                  cond    Obs            Mean          Median         Std Dev         Minimum         Maximum
+          ---------------------------------------------------------------------------------------------------
+                     1      6      14.8333333      14.5000000       2.7868740      12.0000000      20.0000000
+
+                     2      6      23.6666667      23.5000000       2.1602469      21.0000000      27.0000000
+          ---------------------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System             17:11 Thursday, December 24, 2026     5
+
+                                                  The TTEST Procedure
+                                                   Variable:  strscog
+
+                 cond        Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 1                                 6   14.3333    2.5820    1.0541   11.0000   18.0000
+                 2                                 6   21.8333    2.3166    0.9458   19.0000   25.0000
+                 Diff (1-2)  Pooled                    -7.5000    2.4529    1.4162                    
+                 Diff (1-2)  Satterthwaite             -7.5000              1.4162                    
+
+                 cond        Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 1                           14.3333   11.6237   17.0430    2.5820    1.6117    6.3326
+                 2                           21.8333   19.4022   24.2645    2.3166    1.4460    5.6817
+                 Diff (1-2)  Pooled          -7.5000  -10.6554   -4.3446    2.4529    1.7139    4.3047
+                 Diff (1-2)  Satterthwaite   -7.5000  -10.6604   -4.3396                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            10     -5.30    0.0003
+                                 Satterthwaite  Unequal      9.8846     -5.30    0.0004
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F         5         5      1.24    0.8177
+
+
+                                                   The Jenner System             17:11 Thursday, December 24, 2026     6
+
+                                                  The TTEST Procedure
+                                                  Variable:  strstask
+
+                 cond        Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 1                                 6   14.8333    2.7869    1.1377   12.0000   20.0000
+                 2                                 6   23.6667    2.1602    0.8819   21.0000   27.0000
+                 Diff (1-2)  Pooled                    -8.8333    2.4933    1.4395                    
+                 Diff (1-2)  Satterthwaite             -8.8333              1.4395                    
+
+                 cond        Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 1                           14.8333   11.9087   17.7580    2.7869    1.7396    6.8351
+                 2                           23.6667   21.3996   25.9337    2.1602    1.3484    5.2983
+                 Diff (1-2)  Pooled          -8.8333  -12.0408   -5.6259    2.4933    1.7421    4.3756
+                 Diff (1-2)  Satterthwaite   -8.8333  -12.0680   -5.5986                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            10     -6.14    0.0001
+                                 Satterthwaite  Unequal      9.4147     -6.14    0.0001
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F         5         5      1.66    0.5898
+
+
+                                                   The Jenner System             17:11 Thursday, December 24, 2026     7
+
+                                                  The TTEST Procedure
+                                            Difference:  strscog - strstask
+
+                                      N      Mean   Std Dev   Std Err   Minimum   Maximum
+                               --------  --------  --------  --------  --------  --------
+                                      6   -0.5000    1.6432    0.6708   -2.0000    2.0000
+
+                                   Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                               --------  --------  --------  --------  --------  --------
+                                -0.5000   -2.2244    1.2244    1.6432    1.0257    4.0301
+
+                                                    DF   t Value  Pr > |t|
+                                              --------  --------  --------
+                                                     5     -0.75    0.4896
+
+
+                                                   The Jenner System             17:11 Thursday, December 24, 2026     8
+
+                                                  The TTEST Procedure
+                                            Difference:  strscog - strstask
+
+                                      N      Mean   Std Dev   Std Err   Minimum   Maximum
+                               --------  --------  --------  --------  --------  --------
+                                      6   -1.8333    1.7224    0.7032   -4.0000    1.0000
+
+                                   Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                               --------  --------  --------  --------  --------  --------
+                                -1.8333   -3.6409   -0.0258    1.7224    1.0751    4.2244
+
+                                                    DF   t Value  Pr > |t|
+                                              --------  --------  --------
+                                                     5     -2.61    0.0478
+

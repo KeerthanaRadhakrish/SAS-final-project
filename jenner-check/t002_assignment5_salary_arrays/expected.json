@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-24T17:11:29.668183Z",
+  "_captured_run_id": "r_adbe7a9a21a146c583124cc83706898a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.SALARYDATA has 4 observations and 2 variables.",
+    "NOTE: There were 4 observations read from the data set WORK.SALARYDATA.",
+    "NOTE: The data set WORK.NEWSALARYDATA has 4 observations and 12 variables.",
+    "NOTE: There were 4 observations read from the data set WORK.NEWSALARYDATA."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

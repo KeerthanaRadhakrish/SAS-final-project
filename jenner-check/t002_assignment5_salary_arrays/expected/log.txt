@@ -1,0 +1,55 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          *2;
+5
+6          data salarydata;
+7          input id salary2010;
+8          cards;
+13         ;
+14         run;
+
+NOTE: The data set WORK.SALARYDATA has 4 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+15
+16         data newsalarydata;
+17
+18         set salarydata;
+19
+20         array anewsalary(5) salary2010 salary2011 salary2012 salary2013 salary2014;
+21
+22         array arate(5) newrate1-newrate5 (0.00 0.025 0.03 0.03 0.035);
+23
+24         do year= 1 to 5;
+25
+26         if anewsalary[year]=anewsalary[1] then anewsalary[year]=anewsalary[1];
+27
+28         else anewsalary[year]=anewsalary[1]+(anewsalary[1]*arate[year]);
+29
+30         end;
+31
+32         run;
+
+NOTE: There were 4 observations read from the data set WORK.SALARYDATA.
+NOTE: The data set WORK.NEWSALARYDATA has 4 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+33
+34         proc print data=newsalarydata;
+35         run;
+
+NOTE: There were 4 observations read from the data set WORK.NEWSALARYDATA.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+36
