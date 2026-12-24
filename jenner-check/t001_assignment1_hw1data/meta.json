@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_assignment1_hw1data",
+  "source_file": "Assignment1.sas",
+  "source_blob_sha": "88b0ce7d0d819f631e9d87eea33f03e8c417e9e9",
+  "source_commit": "9c067d0b8bb588e4859c8ec564ff1e08e542937d",
+  "notes": "Question 1 of homework 1 (inline cholesterol data, PROC PRINT/MEANS/FREQ) taken verbatim; question 2 reads an external tab file and is not included."
+}

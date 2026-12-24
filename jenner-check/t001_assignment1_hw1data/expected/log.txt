@@ -1,0 +1,59 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          *1
+5          a)Inputing data manually;
+6          data hw1data;
+7          input id $ chol1 chol2 age disease;
+8          cards;
+29         ;
+30         run;
+
+NOTE: The data set WORK.HW1DATA has 20 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+31         *b)Printing data;
+32         proc print data=hw1data;
+33         run;
+
+NOTE: There were 20 observations read from the data set WORK.HW1DATA.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+34         *c)calculating means of cholesterol levels at two exams;
+35         proc means data= hw1data;
+36         var chol1 chol2;
+37         run;
+NOTE: There were 20 observations read from the data set WORK.HW1DATA.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+38         *d)calculating proportions of those who have and who do not have disease;
+39         proc freq data=hw1data;
+40         tables disease;
+41         run;
+NOTE: There were 20 observations read from the data set WORK.HW1DATA.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+42         *e)printing first 8 observations for chol2 and age;
+43         proc print data=hw1data(obs=8);
+44         var chol2 age;
+45         run;
+
+NOTE: There were 8 observations read from the data set WORK.HW1DATA.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_assignment4_fev",
+  "source_file": "Assignment 4.sas",
+  "source_blob_sha": "c446876aff94b672994d1e7920b694f405773b0f",
+  "source_commit": "9c067d0b8bb588e4859c8ec564ff1e08e542937d",
+  "notes": "Assignment 4 verbatim except the dataset path now reads sample data created in autoexec (16 rows standing in for fev.sas7bdat)."
+}

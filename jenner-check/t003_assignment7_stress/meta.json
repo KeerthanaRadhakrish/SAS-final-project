@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_assignment7_stress",
+  "source_file": "Assignment 7.sas",
+  "source_blob_sha": "22d21f3ca357d4953eefffb18d8d0fd1124ef243",
+  "source_commit": "9c067d0b8bb588e4859c8ec564ff1e08e542937d",
+  "notes": "Assignment 7 verbatim except libname path redirected to the working dir; autoexec creates 12 sample rows standing in for stress.sas7bdat."
+}
